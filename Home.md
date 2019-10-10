@@ -4,4 +4,4 @@ ___
 #### Where to go?
 * [Assignment](Assignment)
 * [Use cases](use_cases)
-* [Model Domain](ModelDomain)
+* [Model Domain](model_domain)
