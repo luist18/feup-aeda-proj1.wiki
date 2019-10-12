@@ -5,3 +5,5 @@ ___
 * [Assignment](Assignment)
 * [Use cases](UseCases)
 * [Domain Model](DomainModel)
+* [Design](Design)
+
