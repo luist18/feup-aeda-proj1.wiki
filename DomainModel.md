@@ -1,3 +1,3 @@
 # Domain Model
 
-![Model Domain](ModelDomain.png)
+![Domain Model](DomainModel.png)
