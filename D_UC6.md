@@ -23,10 +23,10 @@ Other identified software classes (e.g. Pure Fabrication):
 * ViewAllRentHistoryController
 * RentManager
 
-## Sequence Diagram
+## Sequence diagram
 
-![Sequence Diagram](SD_UC6.png)
+![Sequence diagram](SD_UC6.png)
 
-## Class Diagram
+## Class diagram
 
-![Class Diagram](CD_UC6.png)
+![Class diagram](CD_UC6.png)

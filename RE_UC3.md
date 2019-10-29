@@ -18,7 +18,8 @@ The core of the company is to be able to provide a vehicle rent to its clients w
 
 ## Pre-conditions
 
-The user is logged in as a renter, this is, a Client or Client Company.
+* The renter is logged in as a renter, this is, a Client or Client Company.
+* The renter already chose a car to rent.
 
 ## Success guarantees
 
@@ -32,7 +33,7 @@ The renter rents a vehicle for a pre-determined period of time.
 4. The renter inserts the schedule.
 5. The system validates the schedule, calculates the price, and shows all the information to the renter, requesting confirmation.
 6. The renter confirms.
-7. The system completes the transaction.
+7. The system completes the transaction and informs about the success of the operation.
 
 ## Variations
 
