@@ -24,8 +24,8 @@ The user had access to the history of all rentals ever made in the company.
 
 ## Steps
 
-1. The company requests to see all the rent history.
-2. The system shows the rent history of all users.
+1. The company requests to see all the rental history.
+2. The system shows the rental history of all users.
 
 ## Variations
 

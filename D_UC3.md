@@ -11,17 +11,17 @@
 |3. The system requests a schedule, i.e., start and finish time.||||
 |4. The renter inserts the schedule.|... validates the schedule internally?|Schedule|Information Expert.|
 ||... validates the schedule globally?|Offer|Information Expert: The Offer knows the available schedules.|
-||... creates the contract?|ContractsManager|Creator: ContractsManager aggregates all Contracts.|
-||... calculates the price?|Contract|Information Expert: Contracts knows all the important information to calculate the price.|
+||... creates the rental?|RentalManager|Creator: RentalManager aggregates all Rentals.|
+||... calculates the price?|Rental|Information Expert: Rentals knows all the important information to calculate the price.|
 |5. The system shows all the information to the renter, requesting confirmation||||
-|6. The renter confirms.|... saves the contract?|ContractsManager|Information Expert: ContractsManager aggregates all Contracts.|
+|6. The renter confirms.|... saves the Rental?|RentalManager|Information Expert: RentalManager aggregates all Rentals.|
 |7. The system informs about the success of the operation|||
 
 ## Systematization
 
 From the rational results that the conceptual classes promoted to software classes are:
 
-* Contract
+* Rental
 * Offer
 * Vehicle
 * Schedule
@@ -31,7 +31,7 @@ Other identified software classes (e.g. Pure Fabrication):
 
 * RentVehicleUI
 * RentVehicleController
-* ContractsManager
+* RentalManager
 
 ## Sequece diagram
 
