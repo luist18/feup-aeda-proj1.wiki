@@ -1,4 +1,4 @@
-# Use case 6: View All Rent History
+# Use case 6: View All Rental History
 
 ## Description
 

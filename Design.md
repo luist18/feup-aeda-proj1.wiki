@@ -2,6 +2,7 @@
 
 | **UC** |           **Description**           |
 | ------ | ----------------------------------- |
-|  UC2   | [View Recommended Offers](D_UC2.md) |
+|  UC1   |  [Manage Provided Vehicles](D_UC1)  |
+|  UC2   |  [View Recommended Offers](D_UC2)   |
 |  UC3   |        [Rent Vehicle](D_UC3)        |
-|  UC6   |   [View All Rent History](D_UC6)    |
+|  UC6   |  [View All Rental History](D_UC6)   |

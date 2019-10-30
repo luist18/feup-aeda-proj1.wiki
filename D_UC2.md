@@ -1,6 +1,6 @@
 # Use case 2: View Recommended Offers
 
-## Ratinoal
+## Rational
 
 |Main flow|Question: what class ...|Answer|Justification|
 |---------|------------------------|------|-------------|

@@ -28,21 +28,23 @@ The specific vehicle information changes.
 1. The provider requests the management of the vehicles.
 2. The system asks what the provider wishes to do.
 
-From now on three paths could be taken, each one of them is described below.
+From now on three paths can be taken, each one of them is described below.
 
 ### Addition of a vehicle
 
 3. The provider chooses to add a vehicle to their personal list.
 4. The system asks for the type of vehicle.
-   1. The user chooses passenger vehicle.
+   1. The provider chooses passenger vehicle.
       1. The system asks for the quantity of seats.
-      2. The user inserts the quantity of seats.
-   2. The user chooses commercial vehicle.
+      2. The provider inserts the quantity of seats.
+   2. The provier chooses commercial vehicle.
       1. The system asks for the max volume and weight.
-      2. The user inserts the max volume and weight.
+      2. The provider inserts the max volume and weight.
       3. The system asks if the vehicle is refrigerated.
-      4. The user inserts if the vehicle is refrigerated.
-5. The system validates the vehicle and adds it to the provider's personal list.
+      4. The provier inserts if the vehicle is refrigerated.
+5. The system shows the vehicle information and requests confirmation.
+6. The provider confirms.
+7. The system adds the vehicle to the provider's personal list.
 
 ### Removal of a vehicle
 
@@ -51,7 +53,7 @@ From now on three paths could be taken, each one of them is described below.
 5. The provider chooses the vehicle.
 6. The system removes the vehicle from the provider's personal list.
 
-### Edit vehicle preferences
+### Edition of vehicle preferences
 
 3. The provider chooses to edit a vehicle preferences.
 4. The system shows the list of vehicles and requests one.
@@ -91,12 +93,15 @@ The provider wishes to cancel the use case.
 5 . The vehicle is invalid.
 > The addition is aborted and the system asks what the provider wishes to do (step 2.).
 
+6 . The provider does not confirm.
+> The addition is aborted and the system asks what the provider wishes to to (step 2.).
+
 ### Removal of a vehicle
 
 5 . The vehicle is invalid or requested cancellation.
 > The removal is aborted and the system asks what the provider wishes to do (step 2.).
 
-### Edit vehicle preferences
+### Edition of preferences
 
 5 . The vehicle is invalid.
 > The system shows the list of vehicles and requests one (step 4.).
@@ -112,4 +117,4 @@ The provider wishes to cancel the use case.
 
 ## Issues
 
-* What are the parameters of the rental schedule?
+* n/a
