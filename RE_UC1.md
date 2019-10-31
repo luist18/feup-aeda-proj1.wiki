@@ -49,7 +49,7 @@ From now on three paths can be taken, each one of them is described below.
 ### Removal of a vehicle
 
 3. The provider chooses to remove a vehicle from their personal list.
-4. The system shows the list of vehicle and requests a vehicle to remove.
+4. The system shows the list of vehicles and requests a vehicle to remove.
 5. The provider chooses the vehicle.
 6. The system removes the vehicle from the provider's personal list.
 
