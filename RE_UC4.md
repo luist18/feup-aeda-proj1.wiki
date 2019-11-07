@@ -38,7 +38,7 @@ A vehicle technical failure is reported or a vehicle is delivered.
 
 ### Steps
 
-1. The renter requests the management of their vehicles.
+1. The renter requests the management of their rented vehicles.
 
 2. The systems asks the renter to select the operation.
 
@@ -47,16 +47,20 @@ From now on two path can be taken, each one of them is described below.
 ##### Report technical failure
 
 3. The renter intends to report a technical failure.
-4. The system asks for a description of the technical failure.
-5. The renter describes the technical failure.
-6. The system registers the technical failure.
+4. The systems asks to select an active rental.
+5. The renter selects a rental.
+6. The system asks for a description of the technical failure.
+7. The renter describes the technical failure.
+8. The system registers the technical failure.
 
-##### Deliver vehicle
+##### Schedule vehicle delivery
 
-3. The renter intends to deliver the vehicle.
-4. The system asks for a _suitable delivery date_.
-5. The renter inserts a delivery date.
-6. The system registers the delivery date.
+3. The renter intends to schedule the vehicle delivery date.
+4. The systems asks to select an active rental.
+5. The renter selects a rental.
+6. The system asks for a _suitable delivery date_.
+7. The renter inserts a delivery date.
+8. The system registers the delivery date.
 
 
 
