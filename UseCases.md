@@ -15,5 +15,9 @@ Besides the base actors (i.e., Unregistered User, Company, Client, Client Compan
 |UC1|[Manage Provided Vehicles](RE_UC1)|
 |UC2|[View Recommended Offers](RE_UC2)|
 |UC3|[Rent Vehicle](RE_UC3)|
+|UC4|[Manage rented vehicles](RE_UC4)|
+|UC5|[View rent history](RE_UC5)|
 |UC6|[View All Rental History](RE_UC6)|
-|UC9|[Manage Preferences](RE_UC9)
+|UC7|[View offers](RE_UC7)|
+|UC8|[Register](RE_UC8)|
+|UC9|[Manage Preferences](RE_UC9)|
