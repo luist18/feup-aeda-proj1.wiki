@@ -21,3 +21,5 @@ Besides the base actors (i.e., Unregistered User, Company, Client, Client Compan
 |UC7|[View offers](RE_UC7)|
 |UC8|[Register](RE_UC8)|
 |UC9|[Manage Preferences](RE_UC9)|
+|UC11|[Manage Maintenance Services](RE_UC11)
+|UC12|[View Inactive Clients](RE_UC12)|

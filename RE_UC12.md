@@ -9,12 +9,11 @@ The admin should be able to see all the inactive clients, as well as the past co
 
 ### Primary actor
 
-* Admin
+* Admin (Company)
 
 ### Stakeholders
 
-* Admin
-* Company
+* Admin (Company)
 * Client
 
 ## Pre-conditions
@@ -38,7 +37,7 @@ The renter wishes to cancel the use case.
 
 > The use case is aborted.
 
-2 . There is no inactive clients.
+2 . There are no inactive clients.
 
 > 1. A relevant message is shown.
 > 2. The use case ends.
