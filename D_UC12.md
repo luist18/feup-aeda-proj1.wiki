@@ -6,15 +6,18 @@
 |---------|------------------------|------|-------------|
 |1. The admin requests to view the inactive clients.|... interacts with the user?|ViewInactiveClientsUI|Pure Fabrication.|
 ||... coordinates the use case?|ViewInactiveClientsController|Controller.|
-|2. The system shows the list of inactive clients.|... knows the inactive clients?|ClientManager|Information Expert: the ClientManager knows all the Clients|
+|2. The system shows the list of inactive clients.|... knows the inactive clients?|ClientManager|Information Expert: the ClientManager knows all the Clients.|
 |3. The admin chooses a client.||||
-|4. The system shows all the past contracts of the client.|... knows the past contracts?|TODO||
+|4. The system shows all the past contracts of the client.|... knows the past contracts?|ContractManager|Information Expert: ContractManager knows all the past contracts.|
 
 ## Systematization
 
-From the rational results that the conceptual classes promoted to software classes are:
+Identified software classes (e.g. Pure Fabrication):
 
-Other identified software classes (e.g. Pure Fabrication):
+* ViewInactiveClientsUI
+* ViewInactiveClientsController
+* ClientManager
+* ContractManager
 
 ## Sequece diagram
 
