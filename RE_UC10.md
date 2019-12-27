@@ -1,4 +1,4 @@
-# Use Case 10: View all contracts
+# Use case 10: View all contracts
 
 ## Description
 
