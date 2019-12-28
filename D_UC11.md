@@ -35,6 +35,10 @@ Other identified software classes (e.g. Pure Fabrication):
 
 ![Sequence diagram](SD_UC11.png)
 
+### Extra: Add maintenance day to a vehicle
+
+![Extra sequence diagram](SD_UC11_extra.png)
+
 ## Class diagram
 
 ![Class diagram](CD_UC11.png)
